@@ -1,0 +1,5 @@
+* [Material Design Standards](https://material.google.com)
+* [Android Developer Hub](https://developer.android.com)
+* [Google Maps Android API](https://developers.google.com/maps/documentation/android-api/)
+* [Android Tutorial](http://tutorialspoint.com/android/)
+* [Full Android Activity/Fragment Lifecycle](https://github.com/xxv/android-lifecycle)
