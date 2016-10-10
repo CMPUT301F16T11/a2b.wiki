@@ -56,7 +56,6 @@ As a driver, I want to view start and end geo locations on a map for a request.
 ----------------------------------------------------------------------------------------------------------------
 
 **Goal completions for  Release 2 / Project Part 5(deadline: MONDAY NOVEMBER 28th, 2016) :**
-----------------------------------------------------------------------------------------------------------------
 
 RIDER:
 
