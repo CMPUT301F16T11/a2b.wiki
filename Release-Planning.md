@@ -1,5 +1,5 @@
-Goal completions for Release 1 /  Project Part 4 ( deadline: MONDAY NOVEMBER 14th, 2016) :
-
+**Goal completions for Release 1 /  Project Part 4 ( deadline: MONDAY NOVEMBER 14th, 2016) :**
+----------------------------------------------------------------------------------------------------------------
 RIDER:
 
 US 01.01.01
@@ -53,8 +53,10 @@ As a rider, I want to specify a start and end geo locations on a map for a reque
 
 US 10.02.01 (added 2016-02-29)
 As a driver, I want to view start and end geo locations on a map for a request.
+----------------------------------------------------------------------------------------------------------------
 
-Goal completions for  Release 2 / Project Part 5(deadline: MONDAY NOVEMBER 28th, 2016) :
+**Goal completions for  Release 2 / Project Part 5(deadline: MONDAY NOVEMBER 28th, 2016) :**
+----------------------------------------------------------------------------------------------------------------
 
 RIDER:
 
@@ -93,3 +95,4 @@ As a rider, I want to make requests that will be sent once I get connectivity ag
 
 US 08.04.01
 As a driver, I want to accept requests that will be sent once I get connectivity again.
+----------------------------------------------------------------------------------------------------------------
