@@ -51,4 +51,22 @@ Billy sees another request he likes, with a fare he thinks is reasonable. He fin
 _Based on 05.02.01_  
 Like many a2b drivers, Jamie is _loving_ her experience. She is accepting practically every request she sees! Things are getting out of hand and she loads up a menu which shows her all requests that she has currently agreed to and pending to help keep track. Here she can view the description of each request, as well as the locations required. Jamie is an example of a power user making a more complex request.  
 **Case Eighteen**  
+_Based on US 05.04.01_  
+Jamie is notified that one of her acceptances has been confirmed. She dismisses the notification and heads out to the location.  
+**Case Nineteen**  
 _Based on US 05.03.01_  
+Jamie realises she forgot which acceptance had been confirmed. She pulls over, pulls out the app and checks her currently confirmed rides. She checks the location and hits the road again. Jamie is an excellent example of an average driver making an average request.  
+**Case Twenty**  
+_Based on US 08.01.01_  
+Billy's car breaks down inside of a tunnel. He has no signal. He quickly checks his list of accepted requests and with relief sees that he had only accepted one recently. This shouldn't hurt his rating too harshly. Billy is an example of the slightly higher than average amount of bad luck with cars that an average person might experience. He is also an excellent example of an average driver with an average request.  
+**Case Twenty One**  
+_Based on US 08.02.01_  
+Raine had recently requested a ride on a2b. To her surprise it was one of her real estate clients who was driving. Unfortunately she was now stuck in a no signal zone and he still hadn't arrived. She double-checks the list of requests made that is automatically saved for offline viewing on her a2b app to make sure she did indeed enter the right request. While Raine is likely to be waiting for a long time, she is an excellent example of an average user making an average request.  
+**Case Twenty Two**  
+_Based on US 08.03.01  
+Frustrated, Raine loads in another request, hoping that whenever she gets a glimpse at signal again it will send. Luckily she doesn't wait long, as her phone connects briefly and the request is automatically sent. Raine is an excellent example of an average user making an average request.  
+**Case Twenty Three**  
+_Based on US 08.04.01_  
+Jamie doesn't understand why Billy has so much bad luck with cars. As she is waiting for him to gather his things from his car before she picks him up in the tunnel, she realises her a2b has automatically downloaded a list of current requests for offline viewing. She selects an acceptance of one, knowing that when she leaves the tunnel and enters signal zone, the acceptance will automatically be sent. Jamie is an excellent example of using foresight to optimise her efficiency. She is also an excellent example of an average a2b driver making an average request.  
+**Case Twenty Three**  
+_Based on US 10.01
