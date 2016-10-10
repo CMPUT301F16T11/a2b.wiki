@@ -29,3 +29,26 @@ Billy is one of the most popular a2b drivers in the city. Finally having found h
 **Case Ten**  
 _Based on US 02.01.01_  
 Jamie missed her bus and wants to be home on time for the first episode of "Luke Cage." She realises that "Luke Cage" is a streaming original, however her roommate insisted she would start watching without her if she did not get home by 6. Frantically she pulls out her phone and requests an a2b. She notices that the driver she had the night before has accepted her request after checking the status of her requests. Happily she confirms the acceptance. Riding with Billy had been like being in a limo! Jamie is an excellent example of an average user making an average request.  
+**Case Eleven**  
+_Based on US 03.01.01_  
+Billy remembers when his whole life changed. He was at his friend's house for board game night when Alli kept telling him about this new app called a2b. Billy wasn't a fan of Alli, so he quickly downloaded the app so he could end the conversation. But that wasn't enough for Alli, he also had to sign up. Muttering to himself, Billy creates a unique username, a profile and adds his contact information. Billy is an excellent example of an average user signing up for a2b for the first time.  
+**Case Twelve**  
+_Based on US 03.02.01_  
+Billy is doing really well for himself. He has so much money now that he decides to set up his own private email server. After failing miserably he decides to just make a new account online. He changes his profile on a2b to reflect this change in his contact information. Billy is an excellent of an average rider or driver, making an average request.  
+**Case Thirteen**  
+_Based on US 03.03.01_  
+Jamie really misses Billy and the inviting limo-like atmosphere of his car. She decides to keep requesting rides until she comes across his username again. a2b does not condone this type of usage. When his username finally comes up she touches it and brings up his contact information. Happily, she cancels her request and calls Billy asking him if he wants to get donuts. While this situation is anything but average, the request to bring up contact information for a specific user is an average request.  
+**Case Fourteen**  
+_Based on US 04.01.01_  
+Billy is in a great mood. It's been a year and a half since he started driving for a2b. Now he and his fiance are looking for a property with the help of the wonderful real estate agent who often uses a2b to provide transport for customers. With a content sigh he pulls out the root of his happiness, his a2b app. He decides to search for any requests in his area by clicking the "target" button to load his current location. He finds one nearby and heads out. Billy is an excellent example of a driver making an average request.  
+**Case Fifteen**  
+_Based on 04.02.01_  
+At her fiance's insistence, Jamie has decided to try her hand at a2b driving. She dislikes driving but her fiance insisted it was the "root of all happiness." This annoyed Jamie, so she decided to try her hand at driving to prove him wrong. She doesn't want to drive too far because the roads are bad. Because of this she searches for requests in her neighbourhood with the keyword "Mill Woods." She finds a suitable request and accepts it. Jamie is an excellent example of an average driver making an average request.  
+**Case Sixteen**  
+_Based on 05.01.01_  
+Billy sees another request he likes, with a fare he thinks is reasonable. He finishes his donut and accepts the request. Billy is an excellent example of an average driver making an average request.  
+**Case Seventeen** 
+_Based on 05.02.01_  
+Like many a2b drivers, Jamie is _loving_ her experience. She is accepting practically every request she sees! Things are getting out of hand and she loads up a menu which shows her all requests that she has currently agreed to and pending to help keep track. Here she can view the description of each request, as well as the locations required. Jamie is an example of a power user making a more complex request.  
+**Case Eighteen**  
+_Based on US 05.03.01_  
