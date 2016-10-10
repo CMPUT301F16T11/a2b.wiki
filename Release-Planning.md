@@ -93,4 +93,3 @@ As a rider, I want to make requests that will be sent once I get connectivity ag
 
 US 08.04.01
 As a driver, I want to accept requests that will be sent once I get connectivity again.
-----------------------------------------------------------------------------------------------------------------
