@@ -47,7 +47,7 @@ At her fiance's insistence, Jamie has decided to try her hand at a2b driving. Sh
 **Case Sixteen**  
 _Based on 05.01.01_  
 Billy sees another request he likes, with a fare he thinks is reasonable. He finishes his donut and accepts the request. Billy is an excellent example of an average driver making an average request.  
-**Case Seventeen** 
+**Case Seventeen**  
 _Based on 05.02.01_  
 Like many a2b drivers, Jamie is _loving_ her experience. She is accepting practically every request she sees! Things are getting out of hand and she loads up a menu which shows her all requests that she has currently agreed to and pending to help keep track. Here she can view the description of each request, as well as the locations required. Jamie is an example of a power user making a more complex request.  
 **Case Eighteen**  
@@ -69,4 +69,5 @@ Frustrated, Raine loads in another request, hoping that whenever she gets a glim
 _Based on US 08.04.01_  
 Jamie doesn't understand why Billy has so much bad luck with cars. As she is waiting for him to gather his things from his car before she picks him up in the tunnel, she realises her a2b has automatically downloaded a list of current requests for offline viewing. She selects an acceptance of one, knowing that when she leaves the tunnel and enters signal zone, the acceptance will automatically be sent. Jamie is an excellent example of using foresight to optimise her efficiency. She is also an excellent example of an average a2b driver making an average request.  
 **Case Twenty Three**  
-_Based on US 10.01
+_Based on US 10.01.01_  
+Billy is lost. He needs to go back to the start, to a simpler time. He walks outside, in his heart music is playing. He pulls out his phone and decides to request a ride on a2b for the first time in what feels like a lifetime. He pulls out the phone and selects two random points on the map as his start and end point. He then begins to laugh as he has no intention of confirming any of the acceptances. That's right, Billy is slowly becoming the villain of this story. Despite this, his request including locations that he selected on the map as geo-locations, is an excellent example of an average user's average request.  
