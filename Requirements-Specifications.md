@@ -63,7 +63,7 @@ Billy's car breaks down inside of a tunnel. He has no signal. He quickly checks 
 _Based on US 08.02.01_  
 Raine had recently requested a ride on a2b. To her surprise it was one of her real estate clients who was driving. Unfortunately she was now stuck in a no signal zone and he still hadn't arrived. She double-checks the list of requests made that is automatically saved for offline viewing on her a2b app to make sure she did indeed enter the right request. While Raine is likely to be waiting for a long time, she is an excellent example of an average user making an average request.  
 **Case Twenty Two**  
-_Based on US 08.03.01  
+_Based on US 08.03.01_  
 Frustrated, Raine loads in another request, hoping that whenever she gets a glimpse at signal again it will send. Luckily she doesn't wait long, as her phone connects briefly and the request is automatically sent. Raine is an excellent example of an average user making an average request.  
 **Case Twenty Three**  
 _Based on US 08.04.01_  
@@ -71,3 +71,6 @@ Jamie doesn't understand why Billy has so much bad luck with cars. As she is wai
 **Case Twenty Three**  
 _Based on US 10.01.01_  
 Billy is lost. He needs to go back to the start, to a simpler time. He walks outside, in his heart music is playing. He pulls out his phone and decides to request a ride on a2b for the first time in what feels like a lifetime. He pulls out the phone and selects two random points on the map as his start and end point. He then begins to laugh as he has no intention of confirming any of the acceptances. That's right, Billy is slowly becoming the villain of this story. Despite this, his request including locations that he selected on the map as geo-locations, is an excellent example of an average user's average request.  
+**Case Twenty Four**  
+_Based on US 10.02.01_  
+Jamie is lost. She doesn't know how she got here. Her entire life is falling apart. In desperation she looks at a request sent to her from a user. She sees the start and end geo locations on the request. Perhaps there are answers there, at the start. She gets in her car and drives, one last time. It's her last time because she's sick of driving and wants to be a rider more than a driver now, nothing that dramatic. Regardless, checking the start and end of geo locations of a request is an average driver making an average request. As we've seen however, Jamie's life is anything but average. 
