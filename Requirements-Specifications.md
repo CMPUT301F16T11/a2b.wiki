@@ -219,6 +219,162 @@ A user creates a profile with a unique username and their contact information
 * The user is automatically signed into the service   
 
 **Basic Flow:**  
+* 1 The user views the welcome page
+* 2 The user selects "sign up"
+* 3 The user is prompted to enter a unique username 
+* 4 The user is prompted to enter contact info (phone number, email)
+* 5 The user's account is recorded
+* 6 The user is automatically signed in     
+
+**Exceptions:**  
+* 3 The username chosen is not unique -> loop to 3 until unique
+* 4 Invalid phone number, email -> loop to 4 until valid
+* 5 Cannot record account -> notify the user and reset to step 1
+* 5 sign in failed -> notify the user and reset to step 1         
+
+**Use Case: 11**  
+**ID: US 03.02.01**  
+**Description:** 
+A user would like to edit the contact information in their profile    
+**Primary Actor:** The user (rider or driver)  
+**Supporting Actor(s):** N/A  
+**Goal:** To edit the profile for the user    
+**Trigger:** The user hits the "edit" button in "myprofile"  
+**Pre-conditions:**
+* Connection to the internet
+* The user is logged in
+* The user is in the "myprofile" view
+
+**Post-conditions:** 
+* The account information is updated   
+
+**Basic Flow:**  
+* 1 The user views the main page
+* 2 The user selects my profile button
+* 3 The user selects the edit button 
+* 4 The user is prompted to edit contact info (phone number, email)
+* 5 The user's changes are recorded upon hitting "save"
+* 6 Return to main screen     
+
+**Exceptions:**  
+* 4 Invalid contact info -> Return to 2 after notifying the user
+* 5 Changes could not be saved -> Notify the user and return to 2 
+         
+**Use Case: 12**  
+**ID: US 03.03.01**  
+**Description:** 
+A user would like to find out more information about another user     
+**Primary Actor:** The user  
+**Supporting Actor(s):** The other user (who primary actor is finding info about) 
+**Goal:** To view the contact information for another user    
+**Trigger:** The user hits the "clickable" username in any view  
+**Pre-conditions:**
+* Connection to the internet
+* Logged in
+* Access to the username (ie there is no "search for users" functionality)
+
+**Post-conditions:** 
+* N/A  
+
+**Basic Flow:**  
+* 1 The user views any page with another username on it
+* 2 The user selects the username
+* 3 The user is presented with the contact information associated with that username     
+
+**Exceptions:**  
+* 3 User not found -> back to 1
+   
+**Use Case: 13**  
+**ID: US 04.01.01**  
+**Description:** 
+A driver browses through nearby (or to any geo-location) requests  
+**Primary Actor:** The driver
+**Supporting Actor(s):** Riders placing requests
+**Goal:** To view nearby requests (what should this radius be?)    
+**Trigger:** The driver requests to view requests near a specific geolocation  
+**Pre-conditions:**
+* Connection to the internet
+
+**Post-conditions:** 
+* Should not have any effect on requests, status, etc   
+
+**Basic Flow:**  
+* 1 The driver views the main page
+* 2 The driver selects a geolocation, either their current location or manually
+* 3 The driver touches the search for requests nearby button     
+
+**Exceptions:**  
+* 2 Cannot find location -> reset to 1     
+
+**Use Case: 14**  
+**ID: US 04.02.01**  
+**Description:** 
+A driver searches open requests using a keyword   
+**Primary Actor:** The driver  
+**Supporting Actor(s):** riders sending requests with relevant keyword  
+**Goal:** To display all requests containing the keyword in their description    
+**Trigger:** The driver chooses search by keyword  
+**Pre-conditions:**
+* Connection to the internet
+
+**Post-conditions:** 
+* Should not change any requests or statuses   
+
+**Basic Flow:**  
+* 1 The driver views the main page
+* 2 The driver selects the search button
+* 3 The driver chooses to search by keyword 
+* 4 The driver enters the keyword 
+* 5 A clickable list of corresponding open requests is displayed to the driver
+
+**Exceptions:**  
+* 5 No corresponding requests found -> Loop back to 1 after notifying the driver         
+
+**Use Case: 15**  
+**ID: US 05.01.01**  
+**Description:** 
+A driver wants to accept an open request as well as payment upon completion   
+**Primary Actor:** The driver  
+**Supporting Actor(s):** the rider  
+**Goal:** To accept an open request and payment    
+**Trigger:** The driver accepts an open request, and then completes said request  
+**Pre-conditions:**
+* Connection to the internet
+* An open request exists for the driver to accept
+
+**Post-conditions:** 
+* The request is completed   
+* Payment has been made
+* The driver has completed the request  
+
+**Basic Flow:**  
+* 1 The driver views open requests
+* 2 The drives accepts a request
+* 3 The rider confirms the acceptance 
+* 4 The driver drives the rider and marks the request as complete
+* 5 The rider processes payment and marks the request as complete     
+
+**Exceptions:**  
+* 3 Rider does not confirm acceptance -> Timeout??
+* 4 Driver does not drive the rider -> Give rider option to protest? 
+* 5 rider does not correctly process payment -> notify the rider
+
+**Use Case: 16**  
+**ID: US 05.02.01**  
+**Description:** 
+A user creates a profile with a unique username and their contact information    
+**Primary Actor:** The user  
+**Supporting Actor(s):** N/A  
+**Goal:** To create a profile for the user with a unique username and contact information    
+**Trigger:** The user hits the "sign up" button  
+**Pre-conditions:**
+* Connection to the internet
+
+**Post-conditions:** 
+* The account and account information is update   
+* The user is automatically signed into the service   
+
+**Basic Flow:**  
 * 1 The user views the main page
 * 2 The user selects "sign up"
 * 3 The user is prompted to enter a unique username 
@@ -231,3 +387,5 @@ A user creates a profile with a unique username and their contact information
 * 4 Invalid phone number, email -> loop to 4 until valid
 * 5 Cannot record account -> notify the user and reset to step 1
 * 5 sign in failed -> notify the user and reset to step 1         
+
+
