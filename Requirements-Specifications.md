@@ -54,7 +54,7 @@ A casual rider should be notified of whether or not his request has been accepte
 * The rider has been notified of the acceptance over the standard android notification system  
 
 **Basic Flow:**  
-* A notification appears on the rider's device  
+* 1 A notification appears on the rider's device  
 
 **Exceptions:**  
 * If the rider is not connected to the internet
@@ -75,12 +75,12 @@ A casual rider had submitted a request, but no longer wishes to employ the servi
  
 **Basic Flow:** 
  
-* The (logged in) rider selects a button to view current requests
-* A list of current requests (if any) is populated and displayed to the rider
-* The rider selects one of the current requests and views its details
-* The rider selects a delete button and a dialog confirms the rider would like to delete the request
-* The request is deleted
-* The app returns to main activity  
+* 1 The (logged in) rider selects a button to view current requests
+* 2 A list of current requests (if any) is populated and displayed to the rider
+* 3 The rider selects one of the current requests and views its details
+* 4 The rider selects a delete button and a dialog confirms the rider would like to delete the request
+* 5 The request is deleted
+* 6 The app returns to main activity  
 
 **Exceptions:**
 * If the system cannot access the internet or cannot cancel the request for any reason 
@@ -102,10 +102,10 @@ A casual rider would like to get in contact with a driver who has accepted one o
 * The driver's contact information is presented to the rider in a clear, readable fashion    
 
 **Basic Flow:**  
-* The (logged in) rider selects a button to view current accepted requests
-* The rider selects an accepted request
-* The rider selects a button to view details about the driver who accepted the request
-* The contact information of the driver is presented to the rider    
+* 1 The (logged in) rider selects a button to view current accepted requests
+* 2 The rider selects an accepted request
+* 3 The rider selects a button to view details about the driver who accepted the request
+* 4 The contact information of the driver is presented to the rider    
 
 **Exceptions:**  
 * Contact information not found
