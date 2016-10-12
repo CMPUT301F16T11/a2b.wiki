@@ -14,6 +14,7 @@ A casual rider's car will not start and is in a rush to arrive. He uses a2b by s
 **Exceptions:**  
 * If there is no internet connection, system displays an error
 * System returns to submit request screen to allow for a second try      
+
 **Use Case: 2**  
 **Id: US 01.02.01**  
 **Description:** 
@@ -28,6 +29,7 @@ A casual rider is unsure of what/how many current requests they have. She would 
 * A list of current requests (if any) is populated and displayed to the rider  
 **Exceptions:**  
 * N/A     
+
 **Use Case: 3**  
 **Id: US 01.03.01**  
 **Description:** 
@@ -44,6 +46,7 @@ A casual rider should be notified of whether or not his request has been accepte
 **Exceptions:**  
 * If the rider is not connected to the internet
 * The data should be stored and sent as soon as the device connects    
+
 **Use Case: 4**  
 **Id: US 01.04.01**  
 **Description:** 
@@ -63,6 +66,7 @@ A casual rider had submitted a request, but no longer wishes to employ the servi
 **Exceptions:**
 * If the system cannot access the internet or cannot cancel the request for any reason 
 * The rider is notified and given the opportunity to try again    
+
 **Use Case: 5**  
 **Id: US 01.05.01**  
 **Description:** 
