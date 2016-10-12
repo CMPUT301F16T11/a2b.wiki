@@ -12,13 +12,12 @@ A casual rider's car will not start and is in a rush to arrive. He uses a2b by s
 * A request between the two locations is submitted to a2b servers.  
 
 **Basic Flow:**  
-* The (logged in) rider selects a starting location
-* The rider selects an end location
-* The rider submits the request (with a fare offer?)  
+1 The (logged in) rider selects a starting location
+2 The rider selects an end location
+3 The rider submits the request (with a fare offer?)  
 
 **Exceptions:**  
-* If there is no internet connection, system displays an error
-* System returns to submit request screen to allow for a second try      
+* 1 - If there is no internet connection, system displays an error, loops to step 1  
 
 **Use Case: 2**  
 **Id: US 01.02.01**  
