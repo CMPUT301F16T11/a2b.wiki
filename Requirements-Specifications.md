@@ -17,7 +17,8 @@ A casual rider's car will not start and is in a rush to arrive. He uses a2b by s
 * 3 The rider submits the request (with a fare offer?)  
 
 **Exceptions:**  
-* 1 - If there is no internet connection, system displays an error, loops to step 1  
+* 1 - If there is no internet connection, system displays an error, loops to step 1 (eventually will use use case 21 instead - v2.0?)
+
 
 **Use Case: 2**  
 **Id: US 01.02.01**  
@@ -362,30 +363,168 @@ A driver wants to accept an open request as well as payment upon completion
 **Use Case: 16**  
 **ID: US 05.02.01**  
 **Description:** 
-A user creates a profile with a unique username and their contact information    
-**Primary Actor:** The user  
-**Supporting Actor(s):** N/A  
-**Goal:** To create a profile for the user with a unique username and contact information    
-**Trigger:** The user hits the "sign up" button  
+A driver views all pending accepted requests      
+**Primary Actor:** The driver  
+**Supporting Actor(s):** Riders who submitted the accepted requests 
+**Goal:** To display all pending accepted requests for the driving, including location, description and confirmation status      
+**Trigger:** The driver hits the "pending requests" button    
 **Pre-conditions:**
 * Connection to the internet
+* Logged in  
 
 **Post-conditions:** 
-* The account and account information is update   
-* The user is automatically signed into the service   
+* No change in status or requests   
 
 **Basic Flow:**  
-* 1 The user views the main page
-* 2 The user selects "sign up"
-* 3 The user is prompted to enter a unique username 
-* 4 The user is prompted to enter contact info (phone number, email)
-* 5 The user's account is recorded
-* 6 The user is automatically signed in     
+* 1 The driver selects the pending requests button
+* 2 The driver is shown a list of pending requests (if any) that he/she has accepted
+* 3 Touching a specific requests brings up a detailed view including location, confirmation status, time, etc  
 
 **Exceptions:**  
-* 3 The username chosen is not unique -> loop to 3 until unique
-* 4 Invalid phone number, email -> loop to 4 until valid
-* 5 Cannot record account -> notify the user and reset to step 1
-* 5 sign in failed -> notify the user and reset to step 1         
+* 2 No requests found -> Notify user and return to main screen
+       
+**Use Case: 17**  
+**ID: US 05.03.01**  
+**Description:** 
+A driver wants to see if an accepted request is confirmed    
+**Primary Actor:** The driver  
+**Supporting Actor(s):** The rider confirming the acceptance  
+**Goal:** To display confirmation status of an accepted request    
+**Trigger:** The driver selects a specific accepted request from the pending requests list  
+**Pre-conditions:**
+* Connection to the internet
+* pending requests list is up
+* At least one pending/accepted request exists
 
+**Post-conditions:** 
+* Should not change requests or status   
+
+**Basic Flow:**  
+* 1 The driver selects a specific pending request from pending requests list (see case 16)
+* 2 The confirmation status of the request is displayed    
+
+**Exceptions:**  
+* 1 There are no pending requests -> See use case 16 exceptions     
+
+**Use Case: 18**  
+**ID: US 05.04.01**  
+**Description:** 
+A driver is notified when an acceptance (an open request marked as accepted) has been confirmed by a rider    
+**Primary Actor:** The driver  
+**Supporting Actor(s):** the rider 
+**Goal:** To notify the driver of a confirmed acceptance    
+**Trigger:** The rider confirms the acceptance  
+**Pre-conditions:**
+* Connection to the internet
+* Logged in 
+* Driver has accepted at least one request
+
+**Post-conditions:** 
+* An android system notification has appeared notifying the driver of the confirmation  
+
+**Basic Flow:**  
+* 1 The rider confirms the acceptance
+* 2 A notification appears on the driver's device, informing of this development     
+
+**Exceptions:**         
+
+**Use Case: 19**  
+**ID: US 08.01.01**  
+**Description:** 
+Offline storage of accepted requests (by driver)    
+**Primary Actor:** the driver  
+**Supporting Actor(s):** riders submitting requests  
+**Goal:** To allow the driver to view accepted requests even while offline    
+**Trigger:** The driver loads the "pending requests" view 
+**Pre-conditions:**
+* No connection to internet
+* the driver has accepted at least one request
+
+**Post-conditions:** 
+* No change in requests or status   
+
+**Basic Flow:**  
+* 1 The driver views the main page
+* 2 The driver selects pending requests
+* 3 The driver is notified that he/she is offline and cached data will be used 
+* 4 The driver selects the "accepted" option from the dropdown
+* 5 The accepted requests are presented to the driver in a clickable listview     
+
+**Exceptions:**  
+* 3 No pending requests found in cache -> Notify user and reset to 1
+
+**Use Case: 20**  
+**ID: US 08.02.01**  
+**Description:** 
+A rider views requests they have submitted despite not being connected to the internet   
+**Primary Actor:** The rider  
+**Supporting Actor(s):** N/A  
+**Goal:** To allow the rider to view submitted requests even without internet connection (ie cached submitted requests)      
+**Trigger:** The rider selects the "my requests" option from the dropdown menu in the  
+**Pre-conditions:**
+* No connection to internet
+* The rider has submitted at least one request
+
+**Post-conditions:** 
+* No change in status or requests   
+
+**Basic Flow:**  
+* 1 The rider views the main page
+* 2 The rider selects "pending requests"
+* 3 The rider is warned that they are offline and cached data will be used
+* 4 The rider is selects "my requests" from the dropdown filter menu
+* 5 A clickable listview of the pending requests from this rider is displayed
+
+**Exceptions:**  
+* 3 No pending requests found in cache -> reset to 1 after notifying the rider        
+
+**Use Case: 21**  
+**ID: US 08.03.01**  
+**Description:** 
+A rider makes a request while offline, to be immediately sent once connectivity is restored.  
+**Primary Actor:** The rider  
+**Supporting Actor(s):** N/A  
+**Goal:** To store a request offline until connectivity is restored, at which point to submit said request      
+**Trigger:** The user creates a new request while offline  
+**Pre-conditions:**
+* No internet connection 
+
+**Post-conditions:** 
+* Request is submitted upon re-connection   
+
+**Basic Flow:**  
+* 1 The rider views the main page
+* 2 The rider selects the new request button
+* 3 The rider fills out the details and submits the request as normal 
+* 4 The rider is notified that they are offline and the request will be saved and sent once connectivity is restored     
+
+**Exceptions:**  
+* See exceptions in case 1, these apply here as well (except for no internet connection)
+
+**Use Case: 22**  
+**ID: US 08.04.01**  
+**Description:** 
+A driver accepts a request while offline to be sent once connectivity is restored      
+**Primary Actor:** The driver  
+**Supporting Actor(s):** the rider who sent the request  
+**Goal:** To store the acceptance until connectivity is restored, and then submit the acceptance      
+**Trigger:** The driver accepts a request in the usual manner while offline    
+**Pre-conditions:**
+* No connection to the internet
+* At least one request exists  
+
+**Post-conditions:** 
+* The request is accepted once connectivity is restored    
+
+**Basic Flow:**  
+* 1 The driver views the main page
+* 2 The driver views (cached) pending requests 
+* 3 The driver is warned that he/she is offline and cached data will be used 
+* 4 The driver selects "not accepted" from the dropdown filter menu
+* 5 The driver selects a specific request 
+* 6 The driver selects "accept" while in the detailed view
+* 7 When connectivity is restored, the acceptance is sent   
+
+**Exceptions:**  
+* 3 There are no cached requests -> notify the driver and reset to 1
 
