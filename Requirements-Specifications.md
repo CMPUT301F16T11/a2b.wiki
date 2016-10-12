@@ -112,3 +112,122 @@ A casual rider would like to get in contact with a driver who has accepted one o
 * In this case the system should make an immediate note as all users should have signed up with contact information
 * Internet connection not working
 * The rider should be notified that their connection is not working and given the opportunity to attempt the operation again       
+
+**Use Case: 6**  
+**ID: US 01.06.01**  
+**Description:** 
+A casual rider would like to use the app to provide an reasonable estimation of a fair fare to offer for a trip between two locations.    
+**Primary Actor:** The casual rider  
+**Supporting Actor(s):** N/A  
+**Goal:** To provide a reasonable estimation of a fair fare to offer for a trip between two locations.    
+**Pre-conditions:**
+* App has access to the internet
+* Rider has selected a start and end location  
+
+**Post-conditions:** 
+* A fare estimate based on distance between the two locations and time of day/availability of drivers.    
+
+**Basic Flow:**  
+* 1 The (logged in) rider selects the start and end locations
+* 2 The rider selects a button that provides a fair suggestion
+* 3 A fair suggestion is presented to the rider    
+
+**Exceptions:**  
+* N/A  
+
+**Use Case: 7**  
+**ID: US 01.07.01**  
+**Description:** 
+A rider confirms that a request has been completed and officially transfer payment.      
+**Primary Actor:** The casual rider  
+**Supporting Actor(s):** The driver who has completed the rider's request  
+**Goal:** For the rider to close a request as completed and complete payment to the driver    
+**Pre-conditions:**
+* Driver has accepted and completed the rider's request
+* The rider had confirmed the acceptance  
+
+**Post-conditions:** 
+* The request is closed as completed, and the rider's payment information is processed.   
+
+**Basic Flow:**  
+* 1 The (logged in) rider selects a confirm that they have arrived at the destination
+* 2 The rider selects the payment option  
+
+**Exceptions:**  
+* 2 Valid Payment information not found -> input payment information
+
+**Use Case: 8**  
+**ID: US 01.08.01**  
+**Description:** 
+A casual rider would like to confirm an acceptance of their request.    
+**Primary Actor:** The casual rider  
+**Supporting Actor(s):** The driver who has accepted the rider's request  
+**Goal:** To confirm the acceptance of a request.    
+**Trigger:** The rider hits the "confirm" button for the request  
+**Pre-conditions:**
+* At least one request has been made by the rider
+* At least one request has been accepted by the driver  
+
+**Post-conditions:** 
+* The driver will provide the rider with a ride   
+* The rider will provide the driver with the agreed upon payment   
+
+**Basic Flow:**  
+* 1 The (logged in) rider selects a button to view current accepted requests
+* 2 The rider selects an accepted request
+* 3 The rider confirms this acceptance by touching a button
+* 4 A dialog confirms to the rider that the confirmation has been completed      
+
+**Exceptions:**  
+* N/A   
+
+**Use Case: 9**  
+**ID: US 02.01.01**  
+**Description:** 
+A user (rider or driver) would like to view the status of a request that they have either made, accepted or confirmed.      
+**Primary Actor:** The user (rider or driver)    
+**Supporting Actor(s):** N/A 
+**Goal:** To view the status of a request     
+**Trigger:** The user selects the detail view of a request 
+**Pre-conditions:**
+* At least one request has been made or accepted by the user 
+
+**Post-conditions:** 
+* The status of the request is not effected by this action   
+
+**Basic Flow:**  
+* 1 The (logged in) user selects a button to view current requests involving them
+* 2 The user selects the request in question
+* 3 A detail view (activity) is loaded
+
+**Exceptions:**  
+* 2 Request not found -> return to 1    
+
+**Use Case: 10**  
+**ID: US 03.01.01**  
+**Description:** 
+A user creates a profile with a unique username and their contact information    
+**Primary Actor:** The user  
+**Supporting Actor(s):** N/A  
+**Goal:** To create a profile for the user with a unique username and contact information    
+**Trigger:** The user hits the "sign up" button  
+**Pre-conditions:**
+* Connection to the internet
+
+**Post-conditions:** 
+* The account and account information is update   
+* The user is automatically signed into the service   
+
+**Basic Flow:**  
+* 1 The user views the main page
+* 2 The user selects "sign up"
+* 3 The user is prompted to enter a unique username 
+* 4 The user is prompted to enter contact info (phone number, email)
+* 5 The user's account is recorded
+* 6 The user is automatically signed in     
+
+**Exceptions:**  
+* 3 The username chosen is not unique -> loop to 3 until unique
+* 4 Invalid phone number, email -> loop to 4 until valid
+* 5 Cannot record account -> notify the user and reset to step 1
+* 5 sign in failed -> notify the user and reset to step 1         
