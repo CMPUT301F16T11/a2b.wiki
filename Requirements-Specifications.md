@@ -528,3 +528,51 @@ A driver accepts a request while offline to be sent once connectivity is restore
 **Exceptions:**  
 * 3 There are no cached requests -> notify the driver and reset to 1
 
+**Use Case: 23**  
+**ID: US 10.01.01**  
+**Description:** 
+Specifiy start and end locations on a map for a request  
+**Primary Actor:** The rider  
+**Supporting Actor(s):** N/A  
+**Goal:** To set location data on requests by geolocation on visual map.      
+**Trigger:** The rider selects the first geolocation on the map    
+**Pre-conditions:**
+* Connected to the internet
+* Location services??? - Do we actually need this?   
+
+**Post-conditions:** 
+* The rider is in a position where they can complete their request (with other details) involving these two geolocations    
+
+**Basic Flow:**  
+* 1 The rider selects a location on the map
+* 2 The rider selects the second location on the map
+* 3 The rider chooses to make a new request   
+
+**Exceptions:**  
+* N/A
+
+**Use Case: 24**  
+**ID: US 10.02.01**  
+**Description:** 
+A driver views start and end locations associated with a request directly on a map     
+**Primary Actor:** The driver  
+**Supporting Actor(s):** the rider who sent the request  
+**Goal:** To display the start and end geo locations of the request on the map      
+**Trigger:** The driver selects "view" in the request detail page    
+**Pre-conditions:**
+* At least one request exists
+
+**Post-conditions:** 
+* The locations are shown on the map
+* Should not effect status or requests   
+
+**Basic Flow:**  
+* 1 The driver views the main page
+* 2 The driver views pending requests
+* 3 The driver enters the detail view for a specific request
+* 4 The driver selects "view" 
+* 5 The driver is shown the locations on a map   
+
+**Exceptions:**  
+* N/A
+
