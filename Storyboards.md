@@ -1,1 +1,1 @@
-[Google  Drive Folder](https://drive.google.com/open?id=0B2_ygldU-bxob0tLM2tqbEJKVWs)![](https://files.slack.com/files-pri/T2GL6DLHK-F2PL59415/a2b_storyboard_-_page_1.png)
+[Google  Drive Folder](https://drive.google.com/open?id=0B2_ygldU-bxob0tLM2tqbEJKVWs)!  
