@@ -603,7 +603,7 @@ A driver views start and end locations associated with a request directly on a m
 
 
 # User Stories    
-_Taken From  Project Description__ 
+_Taken From  Project Description_   
 **Requests**  
 _US 01.01.01_  
 As a rider, I want to request rides between two locations.
