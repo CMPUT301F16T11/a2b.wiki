@@ -49,3 +49,56 @@ Tuesday October 11th Minutes:
 * ♣	Finish the test cases
 * ♣	Help convert the stories
 * o	Blockers: usual stuff 
+
+Scrum :  
+Tuesday October 18th
+
+Joey:
+Did:
+- Fixed up the problems of the use cases
+- Bunch of us met up to finish up the sotry board
+Will:
+-This week we will set up the UML.
+Blockers:
+- Blocked on being here on tuesday next week.
+- Possibly 12:40 – 1:00
+- Second floor CSC building.
+- 25 9b
+
+Dallen:
+DidL
+-Worked on the unit testing of the test case
+-Helped a little bit with the sotryboards
+Will:
+- Work on the UML diagram.
+Blockers
+
+Brett:
+Did:
+-Touched up glossary and screenshots of the images
+Will:
+-Work on the UML
+
+KELVIN:
+Did:
+-Worked on the unit tests to fix them up.
+Will:
+-Work on the UML
+
+Brian:
+Did:
+- Fixed up the unit tests
+Will:
+- Think about design patterns and finish up the UML.
+John:
+Did:
+-Fixed up the unit test to ensure they were passing and all ran.
+Will
+-Work on the group to finish up the 
+
+Suggestions:
+- Storyboard for individual test case actually user.
+- The unit tests need to be proffessional
+- Inconsistencies inside of some of the unit tests
+- One case with finger pointer.storyboard). 
+
