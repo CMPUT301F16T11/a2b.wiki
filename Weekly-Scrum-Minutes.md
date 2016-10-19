@@ -98,7 +98,7 @@ Will
 
 Suggestions:
 - Storyboard for individual test case actually user.
-- The unit tests need to be proffessional
+- The unit tests need to be professional
 - Inconsistencies inside of some of the unit tests
 - One case with finger pointer.storyboard). 
 
