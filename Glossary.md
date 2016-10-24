@@ -16,5 +16,10 @@ Useful Android Resources:
 * [Google Maps Android API](https://developers.google.com/maps/documentation/android-api/)
 * [Android Tutorial](http://tutorialspoint.com/android/)
 * [Full Android Activity/Fragment Lifecycle](https://github.com/xxv/android-lifecycle)
-----------------------------------------------------------------------------------------------------------------    
+Competitor Products:
+----------------------------------------------------------------------------------------------------------------
+* [Uber](https://uber.com)
+* [Lyft](https://lyft.com)
+* [TappCar](https://tappcar.com)
+* [Pogo](https://pogocarshare.com)    
 
