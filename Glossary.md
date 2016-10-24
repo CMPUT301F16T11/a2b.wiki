@@ -1,3 +1,5 @@
+Terms:
+----------------------------------------------------------------------------------------------------------------
 <ul><li><b><i>Driver</i>:</b> User who is being paid to take <i>Passenger(s)</i> on a <i>Trip</i> in their <i>Car</i>. They will have a <i>Rating</i> from their past <i>Trips</i> as a driver. These users will have a connected bank account to handle payment for <i>Trips</i>.</li>  
 <li><b><i>Passenger(s)</i>:</b> User who is paying the <i>Driver</i> to take them on a Trip. They will have a <i>Rating</i> from their past <i>Trips</i>. These users have a connected credit card to pay for <i>Trips</i>. Initially the one user who is logged in to the app, other users can be added to the <i>Trip</i> accommodate <i>Fare</i> sharing.</li>  
 <li><b><i>Car</i>:</b> Vehicle owned by <i>Driver</i> that is used to take <i>Passengers</i> on <i>Trips</i>. It has a make and model as well as a classification (Regular, XL, Luxury). XL and Luxury cars are qualified for XL and VIP <i>Trips</i> respectively, but can take Regular <i>Trips</i> as well.</li>  
