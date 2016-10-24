@@ -5,7 +5,8 @@
 <li><b><i>A</i>:</b> Pick up location of a <i>Trip</i>.  Initially set to <i>Passenger’s</i> current location, it is an address.</li>   
 <li><b><i>B</i>:</b> Drop off location of a <i>Trip</i>. It is an address that is null until set by the user. It can also be a set of addresses to accommodate picking up/dropping off multiple <i>Passengers</i>.</li>   
 <li><b><i>Fare</i>:</b> Fee paid to <i>Driver</i> from <i>Passenger(s)</i> upon completion of a <i>Trip</i>. This is a predetermined amount of money that is charged to the <i>Passenger(s)</i> attached card(s).</li>   
-<li><b><i>Rating</i>:</b> Score from 0 to 10 given to both the <i>Driver</i> and <i>Passenger(s)</i> upon completion of a <i>Trip</i>. The average of all past trips as both <i>Driver</i> and <i>Passenger</i> are shown for each user by letter grades A (10-9), B (9-8), C (8-6), D (6-5) and F (5-0).</li>
+<li><b><i>Rating</i>:</b> Score from 0 to 10 given to both the <i>Driver</i> and <i>Passenger(s)</i> upon completion of a <i>Trip</i>. The average of all past trips as both <i>Driver</i> and <i>Passenger</i> are shown for each user by letter grades A (10-9), B (9-8), C (8-6), D (6-5) and F (5-0).</li></ul>
+
 Useful Android Resources:
 ----------------------------------------------------------------------------------------------------------------
 * [Material Design Standards](https://material.google.com)
@@ -14,4 +15,4 @@ Useful Android Resources:
 * [Android Tutorial](http://tutorialspoint.com/android/)
 * [Full Android Activity/Fragment Lifecycle](https://github.com/xxv/android-lifecycle)
 ----------------------------------------------------------------------------------------------------------------    
-</ul>
+
