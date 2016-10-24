@@ -16,6 +16,7 @@ Useful Android Resources:
 * [Google Maps Android API](https://developers.google.com/maps/documentation/android-api/)
 * [Android Tutorial](http://tutorialspoint.com/android/)
 * [Full Android Activity/Fragment Lifecycle](https://github.com/xxv/android-lifecycle)
+
 Competitor Products:
 ----------------------------------------------------------------------------------------------------------------
 * [Uber](https://uber.com)
