@@ -102,3 +102,59 @@ Suggestions:
 - Inconsistencies inside of some of the unit tests
 - One case with finger pointer.storyboard). 
 
+
+
+Oct. 27 Minutes
+John 
+starting up UML 
+documentation 
+decent prototype for UML 
+Plans to set up task lisk 
+Plans to set up changelogs
+hoping to start looking at REST API
+Blockers: One midterm (not a big deal)
+Brett
+UML rough draft
+use case storyboard 
+plans to work on one or two little tasks
+blockers: couple of testss, stuff going on
+Kelvin
+modified UML diagram 
+some subtle changes 
+streamlined 
+plans to start doing the code 
+blockers: midterm, more assignments
+blockers: squash tournament 
+blockers: free after tournament 
+Joey 
+modified UML diagram 
+removing duplicate tests 
+plans to taking a crack at new tasks
+blockers: couple of midterms 
+Dallin 
+unit test cases 
+consolidated them 
+refactoring them into main classes instead of multiple classes
+plans to: task list 
+Blockers: after tuesday done midterms, able to put in more hours 
+plans to build more base code off uml diagrams 
+blockers: just the midterms 
+blockers: planning on going to lethbridge
+blcokers: can work remotely if necessary 
+Brian
+unit tests 
+fixing up formatting
+based on suggestions
+UML diagram refinement with joey and kelvin 
+plans to: look at task list
+blockers: another project due this friday
+blockers: hoping to finish up it real quick 
+
+
+OSM LAB 8
+map object openstreetmaps
+can draw markers given geolocations
+doesn’t do routing, has another service
+mapquest gives routes
+function to draw on map
+estimates distance and time it will take 
