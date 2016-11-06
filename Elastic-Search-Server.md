@@ -1,7 +1,7 @@
 Server info
 -----------------------------------------------------
 * Description:	Ubuntu 14.04.5 LTS
-* Hosting provider Amazon web services
+* Hosting provider: Amazon web services
 
 Elastic Search info
 -----------------------------------------------------
