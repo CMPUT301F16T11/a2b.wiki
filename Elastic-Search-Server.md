@@ -18,7 +18,11 @@ What to do if elastic search stops working?
 sudo service elasticsearch restart
 ```
 OR
+```
 sudo service elasticsearch start
+```
 
 Then check if its running with 
+```
 sudo service elasticsearch status
+```
