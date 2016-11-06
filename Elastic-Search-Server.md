@@ -14,7 +14,9 @@ DM @brianofrim if you want the ssh creds. Can't post them here b/c  http://www.t
 
 What to do if elastic search stops working?
 ----------------------------------------------------
-```sudo service elasticsearch restart```
+```
+sudo service elasticsearch restart
+```
 OR
 sudo service elasticsearch start
 
