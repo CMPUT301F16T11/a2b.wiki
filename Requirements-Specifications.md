@@ -602,6 +602,7 @@ A driver views start and end locations associated with a request directly on a m
 * N/A
 
 **Use Case: 25**
+<br>
 **ID: US 1.09.01 (added 2016-11-14)**
 **Story:** 26
 **Description:**
