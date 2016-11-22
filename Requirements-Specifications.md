@@ -906,9 +906,6 @@ As a driver, I should be able filter request searches by price per KM and price.
 _US 04.04.01 (added 2016-11-14)_
 As a driver, I should be able to see the addresses of the requests.
 
-_US 04.05.01 (added 2016-11-14)_
-As a driver, I should be able to search by address or nearby an address.
-
 
 **Status**  
 _US 02.01.01_  
@@ -952,6 +949,9 @@ As a driver, I want to see if my acceptance was accepted.
 
 _US 05.04.01_  
 As a driver, I want to be notified if my ride offer was accepted.
+
+_US 04.05.01 (added 2016-11-14)_
+As a driver, I should be able to search by address or nearby an address.
 
 
 **Offline Behaviour**  
