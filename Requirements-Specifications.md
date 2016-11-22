@@ -623,6 +623,7 @@ A user using A2B has requested a ride to a destination. A driver nearby has acce
 **Post-conditions:**
 <br>
 *	The rider will see a description of the driver’s vehicle on the app when looking at the driver’s profile or request detail
+<br>
 **Basic Flow:**
 <br>
 *	1 The (logged in) rider selects a starting location
@@ -664,7 +665,6 @@ A user has made a ride request and several drivers in the area has accepted his/
 *	User can see a rating for the selected driver
 <br>
 **Basic Flow:**
-<br>
 *	1 The rider makes a request for a ride between two locations
 *	2 Three nearby drivers accept this request
 *	3 The rider is given a notification that his ride has been accepted
