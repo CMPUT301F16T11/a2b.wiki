@@ -636,7 +636,6 @@ A user using A2B has requested a ride to a destination. A driver nearby has acce
 *	7 profile should load for the driver and the user can see a description of the driver’s vehicle
 
 **Exceptions:**
-
 *	1 - If there is no internet connection, system displays an error
 *	2 – The driver may not have provided a description of his vehicle in his profile	
 
@@ -658,23 +657,23 @@ A user has made a ride request and several drivers in the area has accepted his/
 **Trigger:** The rider clicks on a driver’s profile
 <br>
 **Pre-conditions:**
-<br>
+
 *	None
 **Post-conditions:**
-<br>
+
 *	Profile view is loaded to the screen
 *	User can see a rating for the selected driver
-<br>
+
 **Basic Flow:**
+
 *	1 The rider makes a request for a ride between two locations
 *	2 Three nearby drivers accept this request
 *	3 The rider is given a notification that his ride has been accepted
 *	4 The rider now sees a list of drivers willing to drive him he now clicks on one of them to view their profile
 *	5 Profile of the selected driver is loaded and his/her driver rating is clearly seen by the rider
-<br>
+
 **Exceptions:**
 *	No internet connection the user cannot see the driver
-
 
 **Use Case:** 27
 <br>
@@ -692,33 +691,29 @@ A rider has received his ride to his/her location and is prompted to give the dr
 <br>
 **Goal:** To give the driver of the ride a rating out of 5 for the rider’s overall experience
 **Trigger:** The driver sends confirmation that he has given the ride and the rider sends payment, rider is then prompted to give a rating for the driver
-<br>
+
 **Pre-conditions:**
-<br>
+
 *	Rider has received his ride
 *	Rider has sent payment
 *	Rider has been prompted for rating
-<br>
+
 **Post-conditions:**
-<br>
+
 *	The drivers rating on his profile is now updated as the new average including the riders recent rating
-<br>
+
 **Basic Flow:**
-<br>
+
 *	1 The rider receives his ride
 *	2 The rider sends payment for the ride
 *	3 The rider is prompted to provide a rating for the ride
 *	4 Rating is provided, drivers rating is queried from the elastic search server
 *	5 new rating is now added to the sum of the other ratings to calculate a new average rating for the driver
 *	6 Rating is now sent back to server for the driver
-<br>
+
 **Exceptions:**
-<br>
 *	If Internet connection is not available error will be sent
 *	Rider can refuse to provide a rating in which case driver’s rating is unaffected
-
-
-
 
 **Use Case:** 28
 <br>
@@ -737,25 +732,24 @@ A driver wants to add a description of his vehicle for riders to view in his pro
 **Goal:** To add a description of the driver’s vehicle to his profile
 <br>
 **Trigger:** The driver clicks edit in the profile activity
-<br>
+
 **Pre-conditions:**
-<br>
+
 *	Driver’s profile must already exist
-<br>
+
 **Post-conditions:**
-<br>
+
 *	The vehicle description is now shown on the driver’s profile
-<br>
+
 **Basic Flow:**
-<br>
+
 *	1 The driver clicks to view his profile
 *	2 The driver clicks edit
 *	3 The driver types his vehicle description in the edit text view provided for his vehicle description
 *	4 The driver clicks save
 *	5 The driver data is sent to the server
-<br>
+
 **Exceptions:**
-<br>
 *	No internet connection
 *	Vehicle description is too long? Or too short?
 
@@ -776,17 +770,17 @@ A driver wants to add a description of his vehicle for riders to view in his pro
 To display requests with a max value for price per KM or price
 <br>
 **Trigger:** The driver selects requests for price per KM or price
-<br>
+
 **Pre-conditions:**
-<br>
+
 *	At least one request exists
-<br>
+
 **Post-conditions:**
-<br>
+
 *	The requests that have been filtered are displayed to the driver
-<br>
+
 **Basic Flow:**
-<br>
+
 *	1 The driver clicks on the request page
 *	2 The driver clicks the spinner and selects price per KM or price
 *	3 dialog opens to ask the driver for a max price he wants to pay per KM or total price in general
@@ -794,13 +788,11 @@ To display requests with a max value for price per KM or price
 *	5 elasticsearch controller queries based on given information. Results are either requests with the total
  price given or price per km.
 *	6 requests are printed and shown to the driver
-<br>
+
 **Exceptions:**
-<br>
 *	No internet connection
 *	No requests exist at all
 *	Driver gives an invalid price(negative number)
-
 
 **Use Case:** 30
 <br>
@@ -819,23 +811,22 @@ A driver wants to view the addresses of the start and finish locations of a ride
 **Goal:** To display the start and end addresses of a request 
 <br>
 **Trigger:** The driver selects "view" in the request detail page
-<br>
+
 **Pre-conditions:**
-<br>
+
 *	At least one request exists
-<br>
+
 **Post-conditions:**
-<br>
+
 *	The addresses of the start and end locations are shown to the driver
-<br>
+
 **Basic Flow:**
-<br>
+
 *	1 The driver clicks to see a list of requests
 *	2 The driver clicks on one specific request
 *	3 The driver is now presented a view of all the request details including the addresses of the start and end locations of the request
-<br>
+
 **Exceptions:**
-<br>
 *	No internet connection
 
 **Use Case: 31**
@@ -855,26 +846,25 @@ A driver wants to search requests by address or nearby address
 **Goal:** To display requests based on a given address, it can be done either by direct match or nearby address
 <br>
 **Trigger:** The driver selects address or nearby address under the spinner selections when in the requests view
-<br>
+
 **Pre-conditions:**
-<br>
+
 *	At least one request exists
 *	Connected to the internet
-<br>
+
 **Post-conditions:**
-<br>
+
 *	The requests with the specific location included or nearby the location are displayed
-<br>
+
 **Basic Flow:**
-<br>
+
 *	1 The driver selects requests in the main menu
 *	2 The driver either selects ‘nearby address’ or ‘address’ under the spinner menu for request filters 
 *	3 Dialog will pop up asking driver for the address to filter by 
 *	4 If driver selected nearby address then elastic search controllers will query server for requests that are within 5 km of the given address. If address was selected then only requests with locations with that specific address will be searched for
 *	5 requests are displayed to the screen
-<br>
+
 **Exceptions:**
-<br>
 *	no connection to the internet
 *	non existent address is given
 
