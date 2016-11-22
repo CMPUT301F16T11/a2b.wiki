@@ -616,17 +616,17 @@ A user using A2B has requested a ride to a destination. A driver nearby has acce
 **Supporting Actor(s):** Any drivers that have accepted the riders request 
 <br>
 **Goal:** to provide the rider a description of the driver’s vehicle 
-<br>
+
 **Pre-conditions:**
-<br>
+
 *	User has at least one of his ride requests accepted by a driver
-<br>
+
 **Post-conditions:**
-<br>
+
 *	The rider will see a description of the driver’s vehicle on the app when looking at the driver’s profile or request detail
-<br>
+
 **Basic Flow:**
-<br>
+
 *	1 The (logged in) rider selects a starting location
 *	2 The rider selects an end location
 *	3 The rider submits the request (with a fare offer?)
@@ -634,9 +634,9 @@ A user using A2B has requested a ride to a destination. A driver nearby has acce
 *	5 the rider is sent a notification that his request has been accepted by a driver
 *	6 the rider clicks on his accepted and request and clicks on the driver’s profile
 *	7 profile should load for the driver and the user can see a description of the driver’s vehicle
-<br>
+
 **Exceptions:**
-<br>
+
 *	1 - If there is no internet connection, system displays an error
 *	2 – The driver may not have provided a description of his vehicle in his profile	
 
