@@ -655,7 +655,7 @@ A user has made a ride request and several drivers in the area has accepted his/
 **Goal:** To display the driver’s driver rating on his profile view
 <br>
 **Trigger:** The rider clicks on a driver’s profile
-<br>
+
 **Pre-conditions:**
 
 *	None
@@ -897,6 +897,18 @@ As a rider, I want to confirm the completion of a request and enable payment.
 _US 01.08.01_  
 As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
 
+_US 1.10.01 (added 2016-11-14)_
+As a rider, I want to see some summary rating of the drivers who accepted my offers.
+
+_US 04.03.01 (added 2016-11-14)_
+As a driver, I should be able filter request searches by price per KM and price.
+
+_US 04.04.01 (added 2016-11-14)_
+As a driver, I should be able to see the addresses of the requests.
+
+_US 04.05.01 (added 2016-11-14)_
+As a driver, I should be able to search by address or nearby an address.
+
 
 **Status**  
 _US 02.01.01_  
@@ -911,6 +923,15 @@ As a user, I want to edit the contact information in my profile.
 
 _US 03.03.01_  
 As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+
+_US 1.09.01 (added 2016-11-14)_
+As a rider, I should see a description of the driver's vehicle.
+
+_US 1.11.01 (added 2016-11-14)_
+As a rider, I want to rate a driver for his/her service (1-5).
+
+_US 03.04.01 (added 2016-11-14)_
+As a driver, in my profile I can provide details about the vehicle I drive.
 
 **Searching**  
 _US 04.01.01_  
