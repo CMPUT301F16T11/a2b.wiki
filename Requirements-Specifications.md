@@ -601,6 +601,180 @@ A driver views start and end locations associated with a request directly on a m
 **Exceptions:**  
 * N/A
 
+**Use Case: 25**
+**ID: US 1.09.01 (added 2016-11-14)**
+**Story:** 26
+**Description:**
+A user using A2B has requested a ride to a destination. A driver nearby has accepted his request and is on his way. The user in need of a ride would like to read a description of the driver’s car so he he/she knows what to look for. 
+**Primary Actor:** The casual rider
+**Supporting Actor(s):** Any drivers that have accepted the riders request 
+**Goal:** to provide the rider a description of the driver’s vehicle 
+**Pre-conditions:**
+*	User has at least one of his ride requests accepted by a driver
+**Post-conditions:**
+*	The rider will see a description of the driver’s vehicle on the app when looking at the driver’s profile or request detail
+Basic Flow:
+*	1 The (logged in) rider selects a starting location
+*	2 The rider selects an end location
+*	3 The rider submits the request (with a fare offer?)
+*	4 A nearby driver accepts the riders request
+*	5 the rider is sent a notification that his request has been accepted by a driver
+*	6 the rider clicks on his accepted and request and clicks on the driver’s profile
+*	7 profile should load for the driver and the user can see a description of the driver’s vehicle
+Exceptions:
+*	1 - If there is no internet connection, system displays an error
+*	2 – The driver may not have provided a description of his vehicle in his profile	
+
+**Use Case:** 26
+**ID: US 1.10.01 (added 2016-11-14)**
+**Story:** 27
+**Description:**
+A user has made a ride request and several drivers in the area has accepted his/her request. The user now with a couple choices of drivers wants to view these driver’s profiles and view their driver rating so that he can make an informed decision
+**Primary Actor:** The rider
+**Supporting Actor(s):** The drivers
+**Goal:** To display the driver’s driver rating on his profile view
+**Trigger:** The rider clicks on a driver’s profile
+**Pre-conditions:**
+*	None
+Post-conditions:
+*	Profile view is loaded to the screen
+*	User can see a rating for the selected driver
+
+Basic Flow:
+*	1 The rider makes a request for a ride between two locations
+*	2 Three nearby drivers accept this request
+*	3 The rider is given a notification that his ride has been accepted
+*	4 The rider now sees a list of drivers willing to drive him he now clicks on one of them to view their profile
+*	5 Profile of the selected driver is loaded and his/her driver rating is clearly seen by the rider
+
+Exceptions:
+*	No internet connection the user cannot see the driver
+
+
+**Use Case:** 27
+**ID: US 1.11.01(added 2016-11-14)**
+**Story:** 28
+**Description:** 
+A rider has received his ride to his/her location and is prompted to give the driver a rating for his overall A2B experience
+**Primary Actor:** The rider
+**Supporting Actor(s):** the driver who gave the ride
+**Goal:** To give the driver of the ride a rating out of 5 for the rider’s overall experience
+**Trigger:** The driver sends confirmation that he has given the ride and the rider sends payment, rider is then prompted to give a rating for the driver
+**Pre-conditions:**
+*	Rider has received his ride
+*	Rider has sent payment
+*	Rider has been prompted for rating
+**Post-conditions:**
+*	The drivers rating on his profile is now updated as the new average including the riders recent rating
+**Basic Flow:**
+*	1 The rider receives his ride
+*	2 The rider sends payment for the ride
+*	3 The rider is prompted to provide a rating for the ride
+*	4 Rating is provided, drivers rating is queried from the elastic search server
+*	5 new rating is now added to the sum of the other ratings to calculate a new average rating for the driver
+*	6 Rating is now sent back to server for the driver
+**Exceptions:**
+*	If Internet connection is not available error will be sent
+*	Rider can refuse to provide a rating in which case driver’s rating is unaffected
+
+
+
+
+**Use Case:** 28
+**ID: US 03.04.01 (added 2016-11-14)**
+**Story:** 29
+**Description:**
+A driver wants to add a description of his vehicle for riders to view in his profile
+**Primary Actor:** The driver
+**Supporting Actor(s):** none
+**Goal:** To add a description of the driver’s vehicle to his profile
+**Trigger:** The driver clicks edit in the profile activity
+**Pre-conditions:**
+*	Driver’s profile must already exist
+**Post-conditions:**
+*	The vehicle description is now shown on the driver’s profile
+**Basic Flow:**
+*	1 The driver clicks to view his profile
+*	2 The driver clicks edit
+*	3 The driver types his vehicle description in the edit text view provided for his vehicle description
+*	4 The driver clicks save
+*	5 The driver data is sent to the server
+**Exceptions:**
+*	No internet connection
+*	Vehicle description is too long? Or too short?
+
+**Use Case: 29**
+**ID: US 04.03.01 (added 2016-11-14)**
+**Story:** 30
+**Description:** A driver wants to filter requests by price per KM or price
+**Primary Actor:** The driver
+**Supporting Actor(s):** none
+**Goal:** 
+To display requests with a max value for price per KM or price
+**Trigger:** The driver selects requests for price per KM or price
+**Pre-conditions:**
+*	At least one request exists
+**Post-conditions:**
+*	The requests that have been filtered are displayed to the driver
+**Basic Flow:**
+*	1 The driver clicks on the request page
+*	2 The driver clicks the spinner and selects price per KM or price
+*	3 dialog opens to ask the driver for a max price he wants to pay per KM or total price in general
+*	4 Driver enters the wanted value
+*	5 elasticsearch controller queries based on given information. Results are either requests with the total price given or price per km.
+*	6 requests are printed and shown to the driver
+**Exceptions:**
+*	No internet connection
+*	No requests exist at all
+*	Driver gives an invalid price(negative number)
+
+
+**Use Case:** 30
+**ID: US 04.04.01 (added 2016-11-14)**
+**Story:** 31
+**Description:** 
+A driver wants to view the addresses of the start and finish locations of a riders request
+**Primary Actor:** The driver
+**Supporting Actor(s):** the rider who sent the request
+**Goal:** To display the start and end addresses of a request 
+**Trigger:** The driver selects "view" in the request detail page
+**Pre-conditions:**
+*	At least one request exists
+**Post-conditions:**
+*	The addresses of the start and end locations are shown to the driver
+**Basic Flow:**
+*	1 The driver clicks to see a list of requests
+*	2 The driver clicks on one specific request
+*	3 The driver is now presented a view of all the request details including the addresses of the start and end locations of the request
+
+**Exceptions:**
+*	No internet connection
+
+**Use Case: 31**
+**ID: US 04.05.01 (added 2016-11-14)**
+**Story:** 32
+**Description:** 
+A driver wants to search requests by address or nearby address
+**Primary Actor:** The driver
+**Supporting Actor(s):** none
+**Goal:** To display requests based on a given address, it can be done either by direct match or nearby address
+**Trigger:** The driver selects address or nearby address under the spinner selections when in the requests view
+**Pre-conditions:**
+*	At least one request exists
+*	Connected to the internet
+**Post-conditions:**
+*	The requests with the specific location included or nearby the location are displayed
+**Basic Flow:**
+*	1 The driver selects requests in the main menu
+*	2 The driver either selects ‘nearby address’ or ‘address’ under the spinner menu for request filters 
+*	3 Dialog will pop up asking driver for the address to filter by 
+*	4 If driver selected nearby address then elastic search controllers will query server for requests that are within 5 km of the given address. If address was selected then only requests with locations with that specific address will be searched for
+*	5 requests are displayed to the screen
+**Exceptions:**
+*	no connection to the internet
+*	non existent address is given
+
+
 
 # User Stories    
 _Taken From  Project Description_   
