@@ -623,7 +623,6 @@ A user using A2B has requested a ride to a destination. A driver nearby has acce
 **Post-conditions:**
 <br>
 *	The rider will see a description of the driver’s vehicle on the app when looking at the driver’s profile or request detail
-<br>
 **Basic Flow:**
 <br>
 *	1 The (logged in) rider selects a starting location
