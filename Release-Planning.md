@@ -93,11 +93,11 @@ As a driver, I want to accept requests that will be sent once I get connectivity
 
 Future Release Planning
 ----------------------------------------------------------------------------
-*Add profile pictures to user profiles
-*Host offline map tiles on the server
-*Integrate with an online payment system
-*Secure user accounts with passwords & 2FA
-*Allow drivers to have multiple vehicles
-*Provide realtime driving instructions to drivers
-*Different vehicle classes (limos, vans)
+* Add profile pictures to user profiles
+* Host offline map tiles on the server
+* Integrate with an online payment system
+* Secure user accounts with passwords & 2FA
+* Allow drivers to have multiple vehicles
+* Provide realtime driving instructions to drivers
+* Different vehicle classes (limos, vans)
 
