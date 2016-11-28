@@ -636,8 +636,7 @@ A user using A2B has requested a ride to a destination. A driver nearby has acce
 *	7 profile should load for the driver and the user can see a description of the driver’s vehicle
 
 **Exceptions:**
-*	1 - If there is no internet connection, system displays an error
-*	2 – The driver may not have provided a description of his vehicle in his profile	
+*	1 - If there is no internet connection, system goes to offline mode	
 
 **Use Case:** 26
 <br>
@@ -669,8 +668,7 @@ A user has made a ride request and several drivers in the area has accepted his/
 *	1 The rider makes a request for a ride between two locations
 *	2 Three nearby drivers accept this request
 *	3 The rider is given a notification that his ride has been accepted
-*	4 The rider now sees a list of drivers willing to drive him he now clicks on one of them to view their profile
-*	5 Profile of the selected driver is loaded and his/her driver rating is clearly seen by the rider
+*	4 The rider now sees a list of drivers willing to drive him and their respective ratings
 
 **Exceptions:**
 *	No internet connection the user cannot see the driver
@@ -697,7 +695,7 @@ A rider has received his ride to his/her location and is prompted to give the dr
 *	Rider has received his ride
 *	Rider has sent payment
 *	Rider has been prompted for rating
-
+*       Internet connection is available
 **Post-conditions:**
 
 *	The drivers rating on his profile is now updated as the new average including the riders recent rating
@@ -712,7 +710,6 @@ A rider has received his ride to his/her location and is prompted to give the dr
 *	6 Rating is now sent back to server for the driver
 
 **Exceptions:**
-*	If Internet connection is not available error will be sent
 *	Rider can refuse to provide a rating in which case driver’s rating is unaffected
 
 **Use Case:** 28
@@ -736,7 +733,7 @@ A driver wants to add a description of his vehicle for riders to view in his pro
 **Pre-conditions:**
 
 *	Driver’s profile must already exist
-
+*       Internet connection is available
 **Post-conditions:**
 
 *	The vehicle description is now shown on the driver’s profile
@@ -750,7 +747,6 @@ A driver wants to add a description of his vehicle for riders to view in his pro
 *	5 The driver data is sent to the server
 
 **Exceptions:**
-*	No internet connection
 *	Vehicle description is too long? Or too short?
 
 **Use Case: 29**
@@ -774,7 +770,7 @@ To display requests with a max value for price per KM or price
 **Pre-conditions:**
 
 *	At least one request exists
-
+*       Internet connection is available
 **Post-conditions:**
 
 *	The requests that have been filtered are displayed to the driver
@@ -790,8 +786,6 @@ To display requests with a max value for price per KM or price
 *	6 requests are printed and shown to the driver
 
 **Exceptions:**
-*	No internet connection
-*	No requests exist at all
 *	Driver gives an invalid price(negative number)
 
 **Use Case:** 30
@@ -815,7 +809,7 @@ A driver wants to view the addresses of the start and finish locations of a ride
 **Pre-conditions:**
 
 *	At least one request exists
-
+*       Internet connection is available
 **Post-conditions:**
 
 *	The addresses of the start and end locations are shown to the driver
@@ -827,7 +821,6 @@ A driver wants to view the addresses of the start and finish locations of a ride
 *	3 The driver is now presented a view of all the request details including the addresses of the start and end locations of the request
 
 **Exceptions:**
-*	No internet connection
 
 **Use Case: 31**
 <br>
@@ -851,7 +844,7 @@ A driver wants to search requests by address or nearby address
 
 *	At least one request exists
 *	Connected to the internet
-
+*       Internet connection is available
 **Post-conditions:**
 
 *	The requests with the specific location included or nearby the location are displayed
@@ -865,7 +858,6 @@ A driver wants to search requests by address or nearby address
 *	5 requests are displayed to the screen
 
 **Exceptions:**
-*	no connection to the internet
 *	non existent address is given
 
 
